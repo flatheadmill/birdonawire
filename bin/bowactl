@@ -1,0 +1,16 @@
+#!/usr/bin/env zshctl
+
+zshctl[man_title]='Bird on a Wire Manuals'
+
+function :help {
+    help=$(<${functions_source[:help]:A:h}/help.md)
+}
+
+function :execute {
+    delegate "$@"
+}
+
+function :complete {
+}
+
+# vim: ft=zsh :
